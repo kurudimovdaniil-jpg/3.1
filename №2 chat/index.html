@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noir AI — Минималистичный AI-чат</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div class="brand-text">
+            <h1>Noir AI</h1>
+            <p>Минималистичный AI-чат в чёрно‑белом стиле</p>
+          </div>
+        </div>
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Сменить тему">
+          <span class="icon sun" aria-hidden="true"></span>
+          <span class="icon moon" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <main class="chat">
+        <div id="chatHistory" class="chat-history"></div>
+
+        <div class="chat-input">
+          <textarea
+            id="userInput"
+            rows="1"
+            placeholder="Напишите сообщение..."
+          ></textarea>
+          <button id="sendBtn" class="send-btn">Отправить</button>
+        </div>
+        <p class="hint">Shift + Enter — новая строка</p>
+      </main>
+
+      <footer class="footer">
+        <span>OpenAI Chat Completions API · Front‑end only</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
